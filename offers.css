@@ -1,0 +1,124 @@
+:root {
+  --primary: #e74c3c;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --text: #333333;
+  --text2: #666666;
+  --footer: #333333;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: var(--bg-light);
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HERO */
+.offers-hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #e74c3c, #c0392b);
+    color: white;
+}
+
+.offers-hero h1 {
+    font-size: 45px;
+}
+
+.offers-hero p {
+    font-size: 18px;
+}
+
+/* OFFERS GRID */
+.offers-container {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 25px;
+
+    flex: 1;
+}
+
+/* CARD */
+.offer-card {
+    position: relative;
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGE */
+.offer-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--primary);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* INFO */
+.offer-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.prices {
+    margin: 10px 0;
+}
+
+.old {
+    text-decoration: line-through;
+    color: var(--text2);
+    margin-right: 10px;
+}
+
+.new {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.save {
+    color: green;
+    font-weight: bold;
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: var(--footer);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

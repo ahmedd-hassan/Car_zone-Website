@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Compare Cars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="compare.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                Car Zone
+            </div>
+            <ul>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="about-us.html">About</a></li>
+                    <li><a href="book.html">Book Car</a></li>
+                    <li><a href="cars.html">Cars</a></li>
+                    <li><a href="compare.html">Compare</a></li>
+                </ul>
+            </ul>
+            <button onclick="dark()" class="dark-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="title">
+            <h1>Compare Cars</h1>
+            <p>Select two cars to compare between</p>
+        </section>
+        <section class="selectors">
+            <div>
+                <label>Car 1:</label>
+                <select id="car1">
+                    <option value="mercedes">Mercedes AMG GT</option>
+                    <option value="porsche">Porsche 911 Carrera</option>
+                    <option value="audi">Audi RS7</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Car 2:</label>
+                <select id="car2">
+                    <option value="audi">Audi RS7</option>
+                    <option value="mercedes">Mercedes AMG GT</option>
+                    <option value="porsche">Porsche 911 Carrera</option>
+                </select>
+            </div>
+            <button onclick="compare()">Compare</button>
+        </section>
+
+        <section class="table">
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th id="name1">Car 1</th>
+                    <th id="name2">Car 2</th>
+                </tr>
+                <tr>
+                    <td>Images</td>
+                    <td id="img1"></td>
+                    <td id="img2"></td>
+
+                </tr>
+                <tr>
+                    <td>Price</td>
+                    <td id="price1"></td>
+                    <td id="price2"></td>
+
+                </tr>
+                <tr>
+                    <td>Engine </td>
+                    <td id="engine1"></td>
+                    <td id="engine2"></td>
+
+                </tr>
+                <tr>
+                    <td>Model </td>
+                    <td id="model1"></td>
+                    <td id="model2"></td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&COPY; 2024 Car Zone - All Rights Reserved</p>
+    </footer>
+
+    <script src="compare.js"></script>
+    <script src="theme.js"></script>
+
+</body>
+
+</html>

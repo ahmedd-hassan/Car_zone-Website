@@ -1,0 +1,152 @@
+:root {
+    --primary: #e74c3c;
+    --bg-light: #f8f9fa;
+    --text: #333;
+    --card: #ffffff;
+    --border: #ddd;
+    --subtext: #666;
+    --footer: #333;
+}
+
+body.dark {
+    --bg-light: #121212;
+    --text: #ffffff;
+    --card: #1e1e1e;
+    --border: #333;
+    --subtext: #bbb;
+    --footer: #111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg-light);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+header {
+    background-color: var(--card);
+    padding: 15px 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin-left: auto;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.dark-btn {
+    color: var(--text);
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.title {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.title h1 {
+    font-size: 32px;
+}
+
+.title p {
+    color: var(--subtext);
+}
+
+.selectors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.selectors select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.selectors button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.table {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+}
+
+td {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+td img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: var(--footer);
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}

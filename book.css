@@ -1,0 +1,105 @@
+:root {
+  --primary: #e74c3c;
+  --bg-light: #f8f9fa;
+  --text: #333;
+  --card: #ffffff;
+  --border: #ddd;
+  --subtext: #666;
+  --footer: #333;
+}
+
+
+
+.dark-btn {
+  color: var(--text);
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+  min-height: calc(100vh - 160px);
+}
+
+form {
+  background-color: var(--card);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  transition: 0.3s;
+}
+
+form h3 {
+  color: var(--primary);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  color: var(--text);
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  text-align: center;
+  background: var(--card);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+input[type="submit"],
+button {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #c0392b;
+}
+
+form div.error {
+  color: var(--primary);
+  font-size: 0.9em;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: var(--footer);
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}

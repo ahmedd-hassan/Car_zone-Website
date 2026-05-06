@@ -1,0 +1,109 @@
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+section h1 {
+    font-size: 40px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 18px;
+    color: #555;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    border: 5px solid #fff;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    max-width: 500px;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #fff;
+}
+
+table caption h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #eee;
+}
+
+
+audio {
+    margin-bottom: 10px;
+}
+
+.sound {
+    margin-bottom: 30px;
+    display: block;
+}
+
+
+figure {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+figure img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+figure figcaption {
+    margin-top: 8px;
+    color: #777;
+}
+
+main {
+    width: 100%;
+    max-width: none;
+    padding: 5px;
+}
+caption{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    
+}
+
+body.light-mode table {
+ background-color: #fff;
+    color: #000;
+}
+
+body.light-mode section h1 {
+color: #000;
+}
